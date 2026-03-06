@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imprex AI - Senin Yeni Asistanın</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sol Menü (Sidebar) -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Imprex AI Logo" class="custom-logo">
+                <h1>Imprex AI</h1>
+            </div>
+            <button class="new-chat-btn" onclick="location.reload()">
+                <i class="fa-solid fa-plus"></i> Yeni Sohbet
+            </button>
+            <div class="history-list">
+                <p class="history-title">Son Sohbetler</p>
+                <div class="history-item active">
+                    <i class="fa-regular fa-message"></i> Imprex'e Merhaba De
+                </div>
+            </div>
+            <div class="user-profile">
+                <div class="profile-avatar"><i class="fa-solid fa-user"></i></div>
+                <span>Ziyaretçi</span>
+            </div>
+        </aside>
+
+        <!-- Ana Sohbet Alanı -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <h2>Imprex AI <span class="badge">Beta</span></h2>
+            </header>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- Karşılama Mesajı -->
+                <div class="message ai-message">
+                    <div class="avatar logo-avatar"><img src="logo.jpg" alt="Imprex"></div>
+                    <div class="message-content">
+                        <p>Merhaba! Ben <strong>Imprex AI</strong>. Size nasıl yardımcı olabilirim?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <form id="chat-form">
+                    <div class="input-wrapper">
+                        <input type="text" id="user-input" placeholder="Imprex AI'a bir şeyler sor..." autocomplete="off" required>
+                        <button type="submit" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </form>
+                <p class="disclaimer">Imprex AI, hata yapabilir. Önemli bilgileri her zaman kontrol edin.</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
